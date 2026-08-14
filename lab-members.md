@@ -15,13 +15,20 @@ My research employs statistics and machine learning to study the genomic data fr
 
 ## **Current Students**
 
-### Leena A. (Summer 2025 - Present)
-Leena is a senior Computer Science major at MSOE.
+### Kelsey C. (Summer 2026 - Present)
+Kelsey is a MSOE Computer Science major and graduate of the 2026 DSAC SPARK summer research program.
 She is analyzing molecular dynamics simulation data to characterize dynamics
 of an $\alpha$-bungarotoxin peptide ligand.
 
 ### Liam S. (Spring 2026 - Present)
-Liam is a sophomore Computer Science major at MSOE.
+Liam is a Computer Science major at MSOE.
+He analyzed molecular dynamics simulation data to characterize dynamics
+of an $\alpha$-bungarotoxin peptide ligand.
+He is currently working with my collaborator at the Medical College of Wisconsin
+on computational genomics projects.
+
+### Max S. (Summer 2026 - Present)
+Max is a MSOE Computer Science major and graduate of the 2026 DSAC SPARK summer research program.
 He is analyzing molecular dynamics simulation data to characterize dynamics
 of an $\alpha$-bungarotoxin peptide ligand.
 
@@ -68,6 +75,11 @@ Joshua worked on software development tasks related to the ringling-cli and ring
 Krystal evaluated methods for detecting chromsomal inversions from SNPs and then implemented and ran a variant calling pipeline.
 Krystal graduated with a B.S. in BioMolecular Engineering in Spring 2019. Krystal then started a  M.S. in Bioinformatics at
 Marquette University in Fall 2019.
+
+### Leena A. (Summer 2025 - Summer 2026)
+Leena was a MSOE Computer Science major who completed a pre-med track.
+She analyzed molecular dynamics simulation data to characterize dynamics
+of an $\alpha$-bungarotoxin peptide ligand.
 
 ### Matt A. (Summer 2019, Fall 2020 - Spring 2021)
 Matt implemented a population genetics simulator and explored how different processes of molecular evolution present in 
