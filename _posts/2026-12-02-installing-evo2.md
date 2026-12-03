@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Installing Evo 2 Nvidia Blackwell"
+title:  "Installing Evo 2 for Nvidia Blackwell"
 date:   2026-12-02 10:13:19
 categories: "system-administration"
 tags: ["ai", "llm", "bioinformatics"]
@@ -80,9 +80,8 @@ outputs, embeddings = evo2_model(input_ids, return_embeddings=True, layer_names=
 print('Embeddings shape: ', embeddings[layer_name].shape)
 ```
 
-I restricted the run to my RTX PRO 4500 using `CUDA_VISIBLE_DEVICES` since it has 32 GB of VRAM, and I wanted to test it out
-with the 7B and 20B parameter models.  I had to specify the other environment variable to allow the transformer library
-to load a pickled file.
+I restricted the run to my RTX PRO 4500 using `CUDA_VISIBLE_DEVICES`.  I had to specify the other
+environment variable to allow the transformer library to load a pickled file.
 
 ```bash
 $ NVTE_ALLOW_UNSAFE_PICKLE_EXTRA_STATE=1 CUDA_VISIBLE_DEVICES="0" python test_evo2.py
