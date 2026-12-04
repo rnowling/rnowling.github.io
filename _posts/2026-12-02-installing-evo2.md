@@ -86,3 +86,13 @@ environment variable to allow the transformer library to load a pickled file.
 ```bash
 $ NVTE_ALLOW_UNSAFE_PICKLE_EXTRA_STATE=1 CUDA_VISIBLE_DEVICES="0" python test_evo2.py
 ```
+
+## Related Papers
+My reason for going through all of this effort to set up Evo 2 (and similar models like DNABERT-2 and NucleotideTransformer)
+that I want to evaluate their utility for feature extraction.  Are the embeddings more useful than k-mers for classification
+and clustering tasks?  Along those lines are two informative papers on the performance of these models across different
+genomic data and tasks:
+
+1. Civale, Vincenzo Yuto, Andrew David Bagdanov, and Alberto Magi. 2026. ["What DNA Foundation Models Learn beyond Sequence Composition."](https://arxiv.org/abs/2610.15711)
+1. Feng, Haonan, Lang Wu, Bingxin Zhao, Chad Huff, Jianjun Zhang, Jia Wu, Lifeng Lin, Peng Wei, and Chong Wu. 2025. ["Benchmarking DNA Foundation Models for Genomic and Genetic Tasks."](https://www.nature.com/articles/s41467-025-65823-8) Nature Communications 16 (1): 10780.
+
